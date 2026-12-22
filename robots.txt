@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khodiyar-auto-parts.vercel.app/sitemap.xml
