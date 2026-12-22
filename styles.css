@@ -1,0 +1,50 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:400 17px/1.6 Barlow,Arial,sans-serif;color:#111;background:#fff}
+h1,h2,h3,.logo,.brands{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,6vw,4.2rem)}
+h2{font-size:2.4rem;margin-bottom:24px}
+a{color:inherit}
+img{max-width:100%;height:auto}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:12px 5%;background:#000;color:#fff;border-bottom:4px solid #e10600}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.5rem;text-decoration:none}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:#ff4a45}
+#menu{display:none;background:none;border:1px solid #fff;color:#fff;padding:6px 14px;border-radius:4px;font:inherit}
+section{padding:64px max(5%,calc((100% - 1100px)/2))}
+.dark{background:#0a0a0a;color:#fff}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;background:#141414}
+.hero p{margin-top:18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:11px 20px;border:2px solid transparent;border-radius:4px;font-weight:600;text-decoration:none;text-align:center;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.red{background:#d40500;color:#fff}
+.green{background:#0b7a3b;color:#fff}
+.line{border-color:currentColor}
+.tread{height:18px;background:repeating-linear-gradient(120deg,#e10600 0 16px,#000 16px 32px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+.card{display:flex;flex-direction:column;border:1px solid #ddd;border-bottom:5px solid #e10600}
+.card img{width:100%;aspect-ratio:20/13}
+.card div{display:flex;flex-direction:column;flex:1;padding:18px}
+.card h3{font-size:1.7rem}
+.card p{flex:1;margin:6px 0 16px}
+.brands{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;list-style:none}
+.brands li{padding:20px;text-align:center;font-size:2rem;background:#fff;color:#000;border-left:6px solid #e10600}
+.big{font-size:1.4rem;max-width:40ch}
+address{font-style:normal;max-width:45ch}
+footer{padding:24px 5% 96px;text-align:center;background:#000;color:#bbb;border-top:4px solid #e10600}
+.float{position:fixed;right:18px;bottom:18px;z-index:6;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#0b7a3b;box-shadow:0 4px 14px #0006}
+.js .reveal{opacity:0;transform:translateY(20px);transition:.5s}
+.js .reveal.show{opacity:1;transform:none}
+@media(max-width:700px){
+#menu{display:block}
+.js nav{display:none}
+nav{width:100%;flex-direction:column;gap:0}
+nav.open{display:flex}
+nav a{padding:10px 0}
+.hero{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}}
+.card img,.hero img{object-fit:cover}
+.items{list-style:none}.items li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #ddd}.items .btn{padding:4px 12px;flex:none}
